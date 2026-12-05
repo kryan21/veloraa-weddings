@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://veloraa-weddings.pages.dev/sitemap.xml
